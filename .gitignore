@@ -1,0 +1,12 @@
+# Ignore model files
+*.weights
+*.cfg
+*.names
+
+# Ignore large files
+*.pt
+*.onnx
+
+# Ignore local env
+__pycache__/
+.env
